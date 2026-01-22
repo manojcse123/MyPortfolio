@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manoj Kumaravel - Resume</title>
+  <style>
+    @media print {
+      @page {
+        size: A4;
+        margin: 1.3cm;
+      }
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 10pt;
+      line-height: 1.4;
+      color: #333;
+      background: #fff;
+      padding: 1.3cm;
+      max-width: 21cm;
+      margin: 0 auto;
+    }
+    
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 8pt;
+    }
+    
+    .header h1 {
+      font-size: 24pt;
+      font-weight: bold;
+      color: #003366;
+      margin-bottom: 4pt;
+    }
+    
+    .header .role {
+      font-size: 14pt;
+      color: #333;
+    }
+    
+    /* Section Rule */
+    .section-rule {
+      height: 1px;
+      background: #333;
+      margin: 8pt 0;
+    }
+    
+    /* Section Headers */
+    h2 {
+      color: #003366;
+      font-size: 14pt;
+      font-weight: bold;
+      margin-bottom: 6pt;
+    }
+    
+    /* Profile */
+    .profile {
+      margin-bottom: 12pt;
+    }
+    
+    .profile p {
+      text-align: justify;
+    }
+    
+    /* Skills */
+    .skills {
+      margin-bottom: 12pt;
+    }
+    
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4pt 20pt;
+    }
+    
+    .skills-grid li {
+      list-style: disc;
+      margin-left: 20pt;
+    }
+    
+    .skills-grid li strong {
+      color: #333;
+    }
+    
+    /* Projects */
+    .projects {
+      margin-bottom: 12pt;
+    }
+    
+    .project {
+      margin-bottom: 8pt;
+    }
+    
+    .project-title {
+      font-weight: bold;
+    }
+    
+    .project-tech {
+      color: #555;
+    }
+    
+    /* Achievements */
+    .achievements {
+      margin-bottom: 12pt;
+    }
+    
+    .achievements ul {
+      margin-left: 20pt;
+    }
+    
+    .achievements li {
+      margin-bottom: 2pt;
+    }
+    
+    /* Certifications */
+    .certifications {
+      margin-bottom: 12pt;
+    }
+    
+    .certifications ul {
+      margin-left: 20pt;
+    }
+    
+    .certifications li {
+      margin-bottom: 2pt;
+    }
+    
+    /* Education */
+    .education {
+      margin-bottom: 12pt;
+    }
+    
+    .edu-item {
+      margin-bottom: 8pt;
+    }
+    
+    .edu-item .degree {
+      font-weight: bold;
+    }
+    
+    .edu-item .details {
+      display: flex;
+      justify-content: space-between;
+    }
+    
+    /* Contact Footer */
+    .contact-footer {
+      margin-top: 12pt;
+    }
+    
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8pt;
+      text-align: center;
+    }
+    
+    .contact-grid a {
+      color: #003366;
+      text-decoration: none;
+    }
+    
+    .contact-grid a:hover {
+      text-decoration: underline;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6pt;
+    }
+    
+    .contact-item svg {
+      width: 14px;
+      height: 14px;
+      fill: #003366;
+    }
+    
+    /* Download Button */
+    .download-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <button class="download-btn no-print" onclick="window.print()">Download as PDF</button>
+  
+  <!-- Header -->
+  <div class="header">
+    <h1>Manoj Kumaravel</h1>
+    <div class="role">Backend Developer</div>
+  </div>
+  
+  <div class="section-rule"></div>
+  
+  <!-- Profile -->
+  <section class="profile">
+    <h2>Profile</h2>
+    <p>Dedicated and detail-oriented Backend Developer with strong fundamentals in computer science and experience building efficient, scalable web applications. Proficient in developing RESTful APIs, managing databases, and delivering full-stack features using modern technologies. Enthusiastic to contribute to dynamic, growth-oriented teams.</p>
+  </section>
+  
+  <!-- Technical Skills -->
+  <section class="skills">
+    <h2>Technical Skills</h2>
+    <ul class="skills-grid">
+      <li><strong>Back-end:</strong> Node.js, Express.js, MySQL</li>
+      <li><strong>Front-end:</strong> HTML, CSS, JavaScript, React.js</li>
+      <li><strong>Programming:</strong> Java, Python, C</li>
+      <li><strong>Version Control:</strong> Git, GitHub</li>
+    </ul>
+  </section>
+  
+  <!-- Projects -->
+  <section class="projects">
+    <h2>Projects</h2>
+    
+    <div class="project">
+      <span class="project-title">Certificate Verification System</span> — <span class="project-tech">React.js, Node.js</span><br>
+      Built a system to validate academic/professional certificates with frontend dashboard and secure backend API.
+    </div>
+    
+    <div class="project">
+      <span class="project-title">Resume Screening App</span> — <span class="project-tech">React.js, AI</span><br>
+      Developed an AI-powered web app that screens, ranks, and filters resumes based on dynamic job requirements.
+    </div>
+    
+    <div class="project">
+      <span class="project-title">Chess Learning Website</span> — <span class="project-tech">React.js, Node.js, WebSockets</span><br>
+      Real-time multiplayer chess platform with interactive lessons, chat, and live challenges.
+    </div>
+  </section>
+  
+  <!-- Achievements -->
+  <section class="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Participated in Agentic Ethereum Hackathon Final</li>
+      <li>Runner up in Hackforge Hackathon</li>
+      <li>Solved 1750+ coding problems on Skillrack</li>
+      <li>Solved 100+ LeetCode problems</li>
+    </ul>
+  </section>
+  
+  <!-- Certifications -->
+  <section class="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Node.js Developer Certification – Udemy</li>
+      <li>Java Programming Mastery – Udemy</li>
+      <li>React Frontend Developer – Coursera</li>
+    </ul>
+  </section>
+  
+  <!-- Education -->
+  <section class="education">
+    <h2>Education</h2>
+    
+    <div class="edu-item">
+      <div class="degree">B.E. Computer Science and Engineering</div>
+      <div>Rajalakshmi Institute of Technology, Chennai</div>
+      <div class="details">
+        <span>CGPA: 8.61</span>
+        <span>2023 – 2027</span>
+      </div>
+    </div>
+    
+    <div class="edu-item">
+      <div class="degree">12th Grade (State Board) — 93%</div>
+      <div>Center of Excellence (Model School), Chennai</div>
+      <div class="details">
+        <span></span>
+        <span>2022 – 2023</span>
+      </div>
+    </div>
+    
+    <div class="edu-item">
+      <div class="degree">10th Grade (CBSE) — 84%</div>
+      <div>Vidya Mandir Hr. Sec. School, Salem</div>
+      <div class="details">
+        <span></span>
+        <span>2020 – 2021</span>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Footer -->
+  <div class="section-rule"></div>
+  <section class="contact-footer">
+    <div class="contact-grid">
+      <div class="contact-item">
+        <span>📞</span> +91 99423 34113
+      </div>
+      <div class="contact-item">
+        <span>✉️</span> <a href="mailto:manoj20232027@gmail.com">manoj20232027@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <span>🔗</span> <a href="https://www.linkedin.com/in/manoj-k-528726297" target="_blank">LinkedIn</a>
+      </div>
+      <div class="contact-item">
+        <span>💻</span> <a href="https://github.com/manojcse123" target="_blank">GitHub</a>
+      </div>
+      <div class="contact-item">
+        <span>⚡</span> <a href="https://leetcode.com/u/manojk_cse_rit/" target="_blank">LeetCode</a>
+      </div>
+      <div class="contact-item">
+        <span>🎯</span> <a href="http://www.skillrack.com/profile/474950/ed5e84e2978eb54fe40b698a6ea4509838e7ae00" target="_blank">Skillrack</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
